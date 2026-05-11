@@ -20,7 +20,7 @@ jobs:
       run: go build -o nexteo-tablettes.exe server.go
 
     - name: Upload artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: nexteo-tablettes
         path: nexteo-tablettes.exe
